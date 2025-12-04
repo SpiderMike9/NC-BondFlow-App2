@@ -1,7 +1,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { AgentDashboard } from './components/agent/AgentDashboard';
-import { AgentAI } from './components/agent/AgentAI';
+import { AgentAI } from './components/agent/AgentAI'; // import AgentAI from "./components/agent/AgentAI";
 import { NewCaseIntake } from './components/agent/NewCaseIntake';
 import { SkipTraceHub } from './components/agent/SkipTraceHub';
 import { AuthorityHub } from './components/agent/AuthorityHub';
